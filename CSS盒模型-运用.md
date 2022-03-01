@@ -31,8 +31,7 @@ display常见值
 
 `table-cell`
 
-### 盒子居中
-`margin: 0 auto;`  0 auto 0 auto 
+
 ### 边框
 `border: 1px solid black;` solid实线 dashed虚线 dotted点线
 
