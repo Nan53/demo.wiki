@@ -1,5 +1,5 @@
 ### IE盒模型
-box-sizing  设置的width和height包含内边距和边框,浏览器默认使用
+box-sizing  设置的width和height包含内边距和边框,浏览器默认使用;
 ```
 	html{
           box-sizing:border-box;
@@ -17,3 +17,17 @@ box-sizing  设置的width和height包含内边距和边框,浏览器默认使�
 `border-radius: 4px;` 圆角大小
 
 `border-radius: 50%;` 圆
+### 组合盒子 inline-block
+`dislplay:inline-block;`
+
+tab\lf(换行)\ff\cr(回车)\space(空格)  都是空白字符，white-space  属性可以修改并合规则;
+
+盒子间隙可以通过在父级盒子设置`font-size:0px;`,并且再把子盒子font-size调回来;
+```
+.box{
+font-size:0px;
+}
+.box p{
+font-size:16px;
+}
+```
