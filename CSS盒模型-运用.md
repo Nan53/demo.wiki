@@ -8,6 +8,28 @@ box-sizing  设置的width和height包含内边距和边框,浏览器默认使�
   	  box-sizing:inherit;
 	} 
 ```
+### display运用
+display常见值
+
+`none` 隐藏
+
+`block` 展示，块级
+
+`inline-block` 行级块级组合
+
+`inline` 行级
+
+`flex` 
+
+`inline-flex`
+
+`grid`
+
+`inlie-grid`
+
+`table`
+
+`table-cell`
 
 ### 盒子居中
 `margin: 0 auto;`  0 auto 0 auto 
